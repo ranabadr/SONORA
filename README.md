@@ -1,52 +1,72 @@
 # SONORA ONE — Wireless Earbuds Landing Page
 
-A modern, responsive landing page for SONORA ONE, a fictional wireless earbuds brand. The project focuses on clean visual design, thoughtful typography, and a minimal user experience.
+A modern, responsive product landing page for SONORA ONE, a fictional wireless earbuds brand. Designed and developed as a front-end portfolio project using HTML, CSS, and vanilla JavaScript.
 
+## Live Demo
+
+**[View the live website](https://ranabadr.github.io/SONORA/)**
+
+**[View the source code](https://github.com/ranabadr/SONORA)**
 
 ## Preview
 
 ### Desktop
+
 ![SONORA ONE desktop preview](screenshots/desktop.png)
 
 ### Mobile
-![SONORA ONE mobile preview](screenshots/mobile.png)
 
+![SONORA ONE mobile preview](screenshots/mobile.png)
 
 ## About the Project
 
-SONORA ONE is a front-end portfolio project inspired by minimalist product design and transparent audio technology.
+SONORA ONE is a fictional wireless audio brand created as a front-end development portfolio project.
 
-The goal was to create a polished product landing page using core front-end technologies, with particular attention to responsive layouts, visual consistency, and interactive navigation.
+The project explores a minimalist, product-focused visual identity inspired by transparent technology and modern audio design.
+
+The objective was to build a polished landing page while strengthening practical front-end development skills, particularly responsive layouts, CSS styling, and JavaScript interactions.
 
 ## Features
 
-- Responsive layout for desktop, tablet, and mobile screens.
-- Minimalist product-focused design.
-- Mobile navigation menu with animated hamburger icon.
+- Responsive design for desktop, tablet, and mobile screens.
+- Minimalist, product-focused visual design.
+- Mobile navigation with an animated hamburger menu.
 - Smooth scrolling between page sections.
 - Interactive hover and active states.
-- Accessible navigation labels and keyboard interactions.
+- Keyboard-accessible mobile navigation, including Escape-key support.
+- Structured product information and specifications sections.
 
-## Built With
+## Technologies
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts — Manrope
+- **HTML5** — semantic page structure.
+- **CSS3** — responsive layouts, Grid, Flexbox, transitions, and typography.
+- **JavaScript (Vanilla)** — mobile navigation and interactive behavior.
+- **Google Fonts** — Manrope typography.
+- **Git and GitHub** — version control and source-code hosting.
+- **GitHub Pages** — website deployment.
 
 ## Project Structure
 
 ```text
-sonora-one/
+SONORA/
+├── images/
+├── screenshots/
+│   ├── desktop.png
+│   └── mobile.png
 ├── index.html
 ├── style.css
 ├── script.js
-└── images/
+└── README.md
 ```
 
 ## Getting Started
 
-1. Clone or download this repository.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/ranabadr/SONORA.git
+   ```
+
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
@@ -58,4 +78,6 @@ SONORA ONE is a fictional brand created for educational and portfolio purposes. 
 
 ## Author
 
-Front-End Development Portfolio Project
+Front-End Developer
+
+**GitHub:** [@ranabadr](https://github.com/ranabadr)
